@@ -579,7 +579,7 @@ Khi mình tạo một interface và cho nó kế thừa JpaRepository, Spring Da
 
 - **Lưu và cập nhật dữ liệu:**
   - save(S entity): Lưu một entity mới hoặc cập nhật một entity đã tồn tại.
-  - saveAll(Iterable<S> entities): Lưu một danh sách các entity.
+  - saveAll(Iterable<'S'> entities): Lưu một danh sách các entity.
 - **Truy vấn dữ liệu:**
   - findById(ID id): Tìm một entity theo khóa chính (primary key), trả về một Optional<T>.
   - findAll(): Lấy tất cả các entity.
